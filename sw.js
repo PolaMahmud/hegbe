@@ -1,7 +1,7 @@
 // The public preview's service worker. Everything comes from the network first, so an update shows at once. The saved copy is only for when there is no internet.
 // Another site on the same address may clear this copy at any time: nothing breaks, and the next visit fills it again.
 // scripts/public-preview.sh fills in VERSION and SHELL.
-const VERSION = '86626d49d8', SHELL = ["./", "manifest.webmanifest", "assets/app.js?v=8b5a85245f", "assets/style.css?v=c8ec5d6027"];
+const VERSION = '1b90a7445a', SHELL = ["./", "manifest.webmanifest", "assets/app.js?v=7fe73883a8", "assets/style.css?v=f33c6d54c8"];
 const NAME = 'hegbe-preview-' + VERSION;
 const open = () => caches.open(NAME);
 self.addEventListener('install', e => e.waitUntil(open().then(c => c.addAll(SHELL.map(u => new Request(u, { cache: 'no-cache' })))).catch(() => {}).then(() => self.skipWaiting())));

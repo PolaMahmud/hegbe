@@ -1,6 +1,6 @@
 // Pages always come from the network first, so a new version shows at once. The saved copy is only for when there is no internet.
 // scripts/finish.mjs fills in VERSION and SHELL after each build.
-const VERSION = '8673a2aac6', SHELL = ["./","manifest.webmanifest","assets/client-CPrsSZZ7.js","assets/index-l2VDRKd-.js","assets/style-Ch-uPpyQ.css"];
+const VERSION = 'b74d49e7d5', SHELL = ["./","manifest.webmanifest","assets/client-B5Pk9uHd.js","assets/index-DBXwHk9J.js","assets/style-DnphDiXd.css"];
 const APP = 'hegbe-app-' + VERSION, FILES = 'hegbe-files';
 self.addEventListener('install', e => e.waitUntil(caches.open(APP).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: 'no-cache' })))).then(() => self.skipWaiting())));
 // Only the shop's own old copies are cleared: the sample-order site and others on the same address keep theirs.

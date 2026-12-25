@@ -7,8 +7,8 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#c3a8fa",
-  "theme_color": "#c3a8fa",
+  "background_color": "#c4a8f8",
+  "theme_color": "#bca5f5",
   "categories": ["shopping"],
   "share_target": {"action": "./", "method": "GET", "enctype": "application/x-www-form-urlencoded", "params": {"title": "share_title", "text": "share_text", "url": "share_url"}},
   "icons": [
